@@ -1,0 +1,21 @@
+# Build / packaging artifacts
+build/
+infra/lambda_package.zip
+
+# Terraform: ignore state and local dirs, but commit the provider lock file.
+infra/.terraform/
+infra/tfplan
+*.tfstate
+*.tfstate.*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# macOS
+.DS_Store

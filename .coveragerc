@@ -1,0 +1,5 @@
+[run]
+# smoke_http.py is a manual end-to-end script, exercised outside the unit suite.
+omit =
+    scripts/smoke_http.py
+    scripts/smoke_remote.py

@@ -1,0 +1,4 @@
+# Runtime dependencies for the Lambda deployment package.
+# boto3 is provided by the Lambda Python runtime, so it is not bundled here.
+mcp>=1.27,<2
+uvicorn>=0.30.0
